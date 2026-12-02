@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T10:31:02.522045",
+  "generated_at": "2026-12-02T17:21:30.612193",
   "data_date": "2026-12-01",
   "freshness": {
     "expected_date": "2026-12-01",
-    "fresh_ratio": 0.96,
+    "fresh_ratio": 1.0,
     "retries": 0,
     "stale": false
   },
   "market": "kr",
   "universe": "한국 전 종목 (KOSPI·KOSDAQ, 1,000원+, 유동성 필터)",
   "universe_size": 2571,
-  "analyzed": 1315,
+  "analyzed": 1314,
   "passed": 32,
   "results": [
     {
