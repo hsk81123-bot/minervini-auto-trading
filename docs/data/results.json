@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T21:26:19.970420",
+  "generated_at": "2026-12-04T11:01:17.009303",
   "data_date": "2026-12-03",
   "freshness": {
     "expected_date": "2026-12-03",
-    "fresh_ratio": 0.986,
+    "fresh_ratio": 0.9989,
     "retries": 0,
     "stale": false
   },
@@ -11,7 +11,7 @@
   "universe": "US 전 종목 ($10+, 유동성 필터)",
   "universe_size": 5128,
   "analyzed": 2349,
-  "passed": 419,
+  "passed": 421,
   "results": [
     {
       "ticker": "KOD",
@@ -1185,7 +1185,7 @@
       "ma50": 207.02,
       "ma150": 168.61,
       "ma200": 154.65,
-      "high52": 258.94,
+      "high52": 258.98,
       "low52": 96.86,
       "pct_off_high": -0.4,
       "pct_above_low": 166.4,
@@ -1817,7 +1817,7 @@
       "ma50": 369.31,
       "ma150": 332.75,
       "ma200": 290.36,
-      "high52": 474.28,
+      "high52": 474.29,
       "low52": 139.57,
       "pct_off_high": -2.6,
       "pct_above_low": 231.0,
@@ -1905,9 +1905,9 @@
       "ma50": 14.48,
       "ma150": 11.29,
       "ma200": 9.98,
-      "high52": 19.1,
+      "high52": 19.11,
       "low52": 4.97,
-      "pct_off_high": -5.0,
+      "pct_off_high": -5.1,
       "pct_above_low": 265.0,
       "rs_nh": true,
       "vcp": {
@@ -3464,7 +3464,7 @@
       "ma50": 37.92,
       "ma150": 35.13,
       "ma200": 33.42,
-      "high52": 47.63,
+      "high52": 47.64,
       "low52": 20.14,
       "pct_off_high": -0.9,
       "pct_above_low": 134.4,
@@ -3972,7 +3972,7 @@
       "ma50": 315.89,
       "ma150": 282.13,
       "ma200": 261.48,
-      "high52": 388.98,
+      "high52": 389.0,
       "low52": 158.83,
       "pct_off_high": -3.9,
       "pct_above_low": 135.3,
@@ -4760,9 +4760,9 @@
       "ma50": 23.28,
       "ma150": 21.25,
       "ma200": 19.91,
-      "high52": 27.64,
+      "high52": 27.67,
       "low52": 11.45,
-      "pct_off_high": -1.7,
+      "pct_off_high": -1.8,
       "pct_above_low": 137.4,
       "rs_nh": true,
       "vcp": {
@@ -4804,7 +4804,7 @@
       "ma50": 244.42,
       "ma150": 218.09,
       "ma200": 209.77,
-      "high52": 309.13,
+      "high52": 309.22,
       "low52": 160.36,
       "pct_off_high": -0.3,
       "pct_above_low": 92.2,
@@ -5215,7 +5215,7 @@
             "high": 37.16,
             "low": 30.14,
             "depth_pct": 18.9,
-            "vol_ratio": 1.01
+            "vol_ratio": 1.02
           }
         ],
         "pivot": 37.16,
@@ -5908,7 +5908,7 @@
       "ma50": 157.65,
       "ma150": 139.29,
       "ma200": 125.92,
-      "high52": 178.26,
+      "high52": 178.27,
       "low52": 71.75,
       "pct_off_high": -2.1,
       "pct_above_low": 143.2,
@@ -6660,6 +6660,50 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 11
+      }
+    },
+    {
+      "ticker": "BWLP",
+      "name": "BW LPG Limited Common Shares",
+      "rs_rank": 91,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 23.44,
+      "ma50": 22.69,
+      "ma150": 20.62,
+      "ma200": 19.24,
+      "high52": 25.24,
+      "low52": 10.17,
+      "pct_off_high": -7.1,
+      "pct_above_low": 130.5,
+      "rs_nh": true,
+      "vcp": {
+        "score": 16,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-10-28",
+            "lo_date": "2026-11-10",
+            "high": 25.01,
+            "low": 19.53,
+            "depth_pct": 21.9,
+            "vol_ratio": 1.06
+          }
+        ],
+        "pivot": 25.01,
+        "stop": 19.53,
+        "final_depth_pct": 21.9,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 26
       }
     },
     {
@@ -7532,14 +7576,14 @@
             "hi_date": "2026-11-24",
             "lo_date": "2026-12-03",
             "high": 67.48,
-            "low": 62.97,
-            "depth_pct": 6.7,
+            "low": 62.88,
+            "depth_pct": 6.8,
             "vol_ratio": 1.09
           }
         ],
         "pivot": 67.48,
-        "stop": 62.97,
-        "final_depth_pct": 6.7,
+        "stop": 62.88,
+        "final_depth_pct": 6.8,
         "vol_declining": false,
         "dryup": false,
         "base_days": 13
@@ -8468,13 +8512,13 @@
         "rs_rank_70plus": true
       },
       "price": 29.06,
-      "ma50": 28.16,
-      "ma150": 25.91,
-      "ma200": 24.75,
-      "high52": 30.36,
-      "low52": 15.53,
-      "pct_off_high": -4.3,
-      "pct_above_low": 87.1,
+      "ma50": 28.01,
+      "ma150": 25.78,
+      "ma200": 24.62,
+      "high52": 30.2,
+      "low52": 15.45,
+      "pct_off_high": -3.8,
+      "pct_above_low": 88.1,
       "rs_nh": true,
       "vcp": {
         "score": 28,
@@ -8483,14 +8527,14 @@
           {
             "hi_date": "2026-11-10",
             "lo_date": "2026-11-16",
-            "high": 30.3,
-            "low": 26.69,
+            "high": 30.14,
+            "low": 26.55,
             "depth_pct": 11.9,
             "vol_ratio": 1.16
           }
         ],
-        "pivot": 30.3,
-        "stop": 26.69,
+        "pivot": 30.14,
+        "stop": 26.55,
         "final_depth_pct": 11.9,
         "vol_declining": false,
         "dryup": false,
@@ -9228,13 +9272,13 @@
             "hi_date": "2026-11-27",
             "lo_date": "2026-12-03",
             "high": 101.77,
-            "low": 93.65,
+            "low": 93.66,
             "depth_pct": 8.0,
             "vol_ratio": 0.89
           }
         ],
         "pivot": 101.77,
-        "stop": 93.65,
+        "stop": 93.66,
         "final_depth_pct": 8.0,
         "vol_declining": false,
         "dryup": false,
@@ -9884,13 +9928,13 @@
             "hi_date": "2026-11-27",
             "lo_date": "2026-12-03",
             "high": 82.66,
-            "low": 75.39,
+            "low": 75.38,
             "depth_pct": 8.8,
-            "vol_ratio": 1.3
+            "vol_ratio": 1.32
           }
         ],
         "pivot": 82.66,
-        "stop": 75.39,
+        "stop": 75.38,
         "final_depth_pct": 8.8,
         "vol_declining": false,
         "dryup": false,
@@ -9959,7 +10003,7 @@
       "ma50": 492.11,
       "ma150": 451.53,
       "ma200": 451.08,
-      "high52": 566.59,
+      "high52": 566.62,
       "low52": 356.42,
       "pct_off_high": -0.2,
       "pct_above_low": 58.7,
@@ -10408,14 +10452,14 @@
             "hi_date": "2026-11-30",
             "lo_date": "2026-12-03",
             "high": 33.84,
-            "low": 31.53,
-            "depth_pct": 6.8,
+            "low": 31.52,
+            "depth_pct": 6.9,
             "vol_ratio": 0.81
           }
         ],
         "pivot": 33.84,
-        "stop": 31.53,
-        "final_depth_pct": 6.8,
+        "stop": 31.52,
+        "final_depth_pct": 6.9,
         "vol_declining": false,
         "dryup": false,
         "base_days": 20
@@ -10763,7 +10807,7 @@
       "ma50": 155.88,
       "ma150": 140.43,
       "ma200": 136.2,
-      "high52": 185.62,
+      "high52": 185.73,
       "low52": 95.69,
       "pct_off_high": -2.4,
       "pct_above_low": 89.4,
@@ -11186,7 +11230,7 @@
       "high52": 26.19,
       "low52": 15.79,
       "pct_off_high": -2.0,
-      "pct_above_low": 62.5,
+      "pct_above_low": 62.6,
       "rs_nh": true,
       "vcp": {
         "score": 35,
@@ -13040,13 +13084,13 @@
             "hi_date": "2026-11-30",
             "lo_date": "2026-12-03",
             "high": 330.0,
-            "low": 308.6,
+            "low": 308.5,
             "depth_pct": 6.5,
             "vol_ratio": 1.34
           }
         ],
         "pivot": 330.0,
-        "stop": 308.6,
+        "stop": 308.5,
         "final_depth_pct": 6.5,
         "vol_declining": false,
         "dryup": false,
@@ -13510,16 +13554,16 @@
           },
           {
             "hi_date": "2026-11-30",
-            "lo_date": "2026-12-02",
+            "lo_date": "2026-12-03",
             "high": 288.81,
-            "low": 267.76,
-            "depth_pct": 7.3,
-            "vol_ratio": 1.02
+            "low": 266.99,
+            "depth_pct": 7.6,
+            "vol_ratio": 0.97
           }
         ],
         "pivot": 288.81,
-        "stop": 267.76,
-        "final_depth_pct": 7.3,
+        "stop": 266.99,
+        "final_depth_pct": 7.6,
         "vol_declining": false,
         "dryup": false,
         "base_days": 20
@@ -14246,6 +14290,50 @@
       }
     },
     {
+      "ticker": "DD",
+      "name": "DuPont de Nemours, Inc. Common Stock",
+      "rs_rank": 80,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 160.27,
+      "ma50": 141.13,
+      "ma150": 139.18,
+      "ma200": 138.9,
+      "high52": 160.34,
+      "low52": 116.39,
+      "pct_off_high": -0.0,
+      "pct_above_low": 37.7,
+      "rs_nh": true,
+      "vcp": {
+        "score": 25,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-11",
+            "lo_date": "2026-11-20",
+            "high": 158.87,
+            "low": 144.14,
+            "depth_pct": 9.3,
+            "vol_ratio": 1.16
+          }
+        ],
+        "pivot": 158.87,
+        "stop": 144.14,
+        "final_depth_pct": 9.3,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 16
+      }
+    },
+    {
       "ticker": "DEO",
       "name": "Diageo plc Common Stock",
       "rs_rank": 80,
@@ -14446,6 +14534,50 @@
       }
     },
     {
+      "ticker": "PG",
+      "name": "Procter & Gamble Company (The) Common Stock",
+      "rs_rank": 79,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 175.15,
+      "ma50": 160.57,
+      "ma150": 149.96,
+      "ma200": 149.14,
+      "high52": 175.37,
+      "low52": 133.74,
+      "pct_off_high": -0.1,
+      "pct_above_low": 31.0,
+      "rs_nh": true,
+      "vcp": {
+        "score": 33,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-05",
+            "lo_date": "2026-11-06",
+            "high": 170.52,
+            "low": 162.13,
+            "depth_pct": 4.9,
+            "vol_ratio": 1.3
+          }
+        ],
+        "pivot": 170.52,
+        "stop": 162.13,
+        "final_depth_pct": 4.9,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 20
+      }
+    },
+    {
       "ticker": "ABBV",
       "name": "AbbVie Inc. Common Stock",
       "rs_rank": 79,
@@ -14619,50 +14751,6 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 20
-      }
-    },
-    {
-      "ticker": "DD",
-      "name": "DuPont de Nemours, Inc. Common Stock",
-      "rs_rank": 79,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 160.27,
-      "ma50": 141.13,
-      "ma150": 139.18,
-      "ma200": 138.9,
-      "high52": 160.34,
-      "low52": 116.39,
-      "pct_off_high": -0.0,
-      "pct_above_low": 37.7,
-      "rs_nh": true,
-      "vcp": {
-        "score": 25,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-11",
-            "lo_date": "2026-11-20",
-            "high": 158.87,
-            "low": 144.14,
-            "depth_pct": 9.3,
-            "vol_ratio": 1.16
-          }
-        ],
-        "pivot": 158.87,
-        "stop": 144.14,
-        "final_depth_pct": 9.3,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 16
       }
     },
     {
@@ -14986,7 +15074,7 @@
             "high": 105.79,
             "low": 101.3,
             "depth_pct": 4.2,
-            "vol_ratio": 0.75
+            "vol_ratio": 0.76
           }
         ],
         "pivot": 105.79,
@@ -15466,50 +15554,6 @@
       }
     },
     {
-      "ticker": "PG",
-      "name": "Procter & Gamble Company (The) Common Stock",
-      "rs_rank": 78,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 175.15,
-      "ma50": 160.57,
-      "ma150": 149.96,
-      "ma200": 149.14,
-      "high52": 175.37,
-      "low52": 133.74,
-      "pct_off_high": -0.1,
-      "pct_above_low": 31.0,
-      "rs_nh": true,
-      "vcp": {
-        "score": 33,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-05",
-            "lo_date": "2026-11-06",
-            "high": 170.52,
-            "low": 162.13,
-            "depth_pct": 4.9,
-            "vol_ratio": 1.3
-          }
-        ],
-        "pivot": 170.52,
-        "stop": 162.13,
-        "final_depth_pct": 4.9,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 20
-      }
-    },
-    {
       "ticker": "VRSN",
       "name": "VeriSign, Inc.",
       "rs_rank": 78,
@@ -15974,6 +16018,50 @@
       }
     },
     {
+      "ticker": "MRSH",
+      "name": "Marsh Common Stock",
+      "rs_rank": 77,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 213.47,
+      "ma50": 194.25,
+      "ma150": 180.9,
+      "ma200": 178.93,
+      "high52": 219.1,
+      "low52": 154.82,
+      "pct_off_high": -2.6,
+      "pct_above_low": 37.9,
+      "rs_nh": true,
+      "vcp": {
+        "score": 35,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-05",
+            "lo_date": "2026-11-06",
+            "high": 214.0,
+            "low": 202.35,
+            "depth_pct": 5.4,
+            "vol_ratio": 1.05
+          }
+        ],
+        "pivot": 214.0,
+        "stop": 202.35,
+        "final_depth_pct": 5.4,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 20
+      }
+    },
+    {
       "ticker": "SJM",
       "name": "The J.M. Smucker Company Common Stock",
       "rs_rank": 77,
@@ -16390,7 +16478,7 @@
             "high": 139.36,
             "low": 130.85,
             "depth_pct": 6.1,
-            "vol_ratio": 0.7
+            "vol_ratio": 0.71
           }
         ],
         "pivot": 139.36,
@@ -16443,6 +16531,50 @@
         "vol_declining": false,
         "dryup": true,
         "base_days": 90
+      }
+    },
+    {
+      "ticker": "FTV",
+      "name": "Fortive Corporation Common Stock",
+      "rs_rank": 76,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 68.0,
+      "ma50": 62.18,
+      "ma150": 60.52,
+      "ma200": 59.77,
+      "high52": 68.87,
+      "low52": 52.2,
+      "pct_off_high": -1.3,
+      "pct_above_low": 30.3,
+      "rs_nh": true,
+      "vcp": {
+        "score": 35,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-12",
+            "lo_date": "2026-11-25",
+            "high": 68.42,
+            "low": 63.82,
+            "depth_pct": 6.7,
+            "vol_ratio": 0.86
+          }
+        ],
+        "pivot": 68.42,
+        "stop": 63.82,
+        "final_depth_pct": 6.7,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 15
       }
     },
     {
@@ -16531,50 +16663,6 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 15
-      }
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh Common Stock",
-      "rs_rank": 76,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 213.47,
-      "ma50": 194.25,
-      "ma150": 180.9,
-      "ma200": 178.93,
-      "high52": 219.1,
-      "low52": 154.82,
-      "pct_off_high": -2.6,
-      "pct_above_low": 37.9,
-      "rs_nh": true,
-      "vcp": {
-        "score": 35,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-05",
-            "lo_date": "2026-11-06",
-            "high": 214.0,
-            "low": 202.35,
-            "depth_pct": 5.4,
-            "vol_ratio": 1.05
-          }
-        ],
-        "pivot": 214.0,
-        "stop": 202.35,
-        "final_depth_pct": 5.4,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 20
       }
     },
     {
@@ -17054,7 +17142,7 @@
             "high": 57.57,
             "low": 54.61,
             "depth_pct": 5.1,
-            "vol_ratio": 1.2
+            "vol_ratio": 1.43
           }
         ],
         "pivot": 57.57,
@@ -17107,50 +17195,6 @@
         "vol_declining": false,
         "dryup": true,
         "base_days": 17
-      }
-    },
-    {
-      "ticker": "FTV",
-      "name": "Fortive Corporation Common Stock",
-      "rs_rank": 75,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 68.0,
-      "ma50": 62.18,
-      "ma150": 60.52,
-      "ma200": 59.77,
-      "high52": 68.87,
-      "low52": 52.2,
-      "pct_off_high": -1.3,
-      "pct_above_low": 30.3,
-      "rs_nh": true,
-      "vcp": {
-        "score": 35,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-12",
-            "lo_date": "2026-11-25",
-            "high": 68.42,
-            "low": 63.82,
-            "depth_pct": 6.7,
-            "vol_ratio": 0.86
-          }
-        ],
-        "pivot": 68.42,
-        "stop": 63.82,
-        "final_depth_pct": 6.7,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 15
       }
     },
     {
@@ -17239,6 +17283,50 @@
         "vol_declining": false,
         "dryup": true,
         "base_days": 16
+      }
+    },
+    {
+      "ticker": "AWK",
+      "name": "American Water Works Company, Inc. Common Stock",
+      "rs_rank": 75,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 155.28,
+      "ma50": 140.71,
+      "ma150": 133.7,
+      "ma200": 133.34,
+      "high52": 155.39,
+      "low52": 118.11,
+      "pct_off_high": -0.1,
+      "pct_above_low": 31.5,
+      "rs_nh": true,
+      "vcp": {
+        "score": 18,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-09-10",
+            "lo_date": "2026-10-08",
+            "high": 141.52,
+            "low": 125.58,
+            "depth_pct": 11.3,
+            "vol_ratio": 0.9
+          }
+        ],
+        "pivot": 141.52,
+        "stop": 125.58,
+        "final_depth_pct": 11.3,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 60
       }
     },
     {
@@ -17428,14 +17516,14 @@
             "hi_date": "2026-11-24",
             "lo_date": "2026-12-03",
             "high": 566.58,
-            "low": 532.38,
-            "depth_pct": 6.0,
+            "low": 532.26,
+            "depth_pct": 6.1,
             "vol_ratio": 1.03
           }
         ],
         "pivot": 566.58,
-        "stop": 532.38,
-        "final_depth_pct": 6.0,
+        "stop": 532.26,
+        "final_depth_pct": 6.1,
         "vol_declining": true,
         "dryup": false,
         "base_days": 26
@@ -17560,13 +17648,13 @@
             "hi_date": "2026-11-30",
             "lo_date": "2026-12-03",
             "high": 162.27,
-            "low": 153.07,
+            "low": 153.08,
             "depth_pct": 5.7,
             "vol_ratio": 1.36
           }
         ],
         "pivot": 162.27,
-        "stop": 153.07,
+        "stop": 153.08,
         "final_depth_pct": 5.7,
         "vol_declining": false,
         "dryup": false,
@@ -17703,50 +17791,6 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 16
-      }
-    },
-    {
-      "ticker": "AWK",
-      "name": "American Water Works Company, Inc. Common Stock",
-      "rs_rank": 74,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 155.28,
-      "ma50": 140.71,
-      "ma150": 133.7,
-      "ma200": 133.34,
-      "high52": 155.36,
-      "low52": 118.11,
-      "pct_off_high": -0.1,
-      "pct_above_low": 31.5,
-      "rs_nh": true,
-      "vcp": {
-        "score": 18,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-09-10",
-            "lo_date": "2026-10-08",
-            "high": 141.52,
-            "low": 125.58,
-            "depth_pct": 11.3,
-            "vol_ratio": 0.9
-          }
-        ],
-        "pivot": 141.52,
-        "stop": 125.58,
-        "final_depth_pct": 11.3,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 60
       }
     },
     {
@@ -18391,13 +18435,13 @@
             "hi_date": "2026-11-20",
             "lo_date": "2026-12-03",
             "high": 274.34,
-            "low": 258.64,
+            "low": 258.65,
             "depth_pct": 5.7,
             "vol_ratio": 0.91
           }
         ],
         "pivot": 274.34,
-        "stop": 258.64,
+        "stop": 258.65,
         "final_depth_pct": 5.7,
         "vol_declining": true,
         "dryup": false,
@@ -18506,58 +18550,6 @@
         "vol_declining": false,
         "dryup": true,
         "base_days": 4
-      }
-    },
-    {
-      "ticker": "SKYH",
-      "name": "Sky Harbour Group Corporation Class A Common Stock",
-      "rs_rank": 72,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 11.31,
-      "ma50": 10.09,
-      "ma150": 10.02,
-      "ma200": 9.96,
-      "high52": 11.7,
-      "low52": 8.28,
-      "pct_off_high": -3.3,
-      "pct_above_low": 36.5,
-      "rs_nh": true,
-      "vcp": {
-        "score": 44,
-        "count": 2,
-        "contractions": [
-          {
-            "hi_date": "2026-09-03",
-            "lo_date": "2026-10-21",
-            "high": 10.6,
-            "low": 8.98,
-            "depth_pct": 15.3,
-            "vol_ratio": 0.94
-          },
-          {
-            "hi_date": "2026-11-16",
-            "lo_date": "2026-11-25",
-            "high": 11.48,
-            "low": 10.23,
-            "depth_pct": 10.9,
-            "vol_ratio": 1.32
-          }
-        ],
-        "pivot": 11.48,
-        "stop": 10.23,
-        "final_depth_pct": 10.9,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 64
       }
     },
     {
@@ -18733,7 +18725,7 @@
             "high": 46.92,
             "low": 42.47,
             "depth_pct": 9.5,
-            "vol_ratio": 1.03
+            "vol_ratio": 1.04
           }
         ],
         "pivot": 46.92,
@@ -18877,6 +18869,50 @@
       }
     },
     {
+      "ticker": "HRB",
+      "name": "H&R Block, Inc. Common Stock",
+      "rs_rank": 72,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 46.72,
+      "ma50": 46.67,
+      "ma150": 43.04,
+      "ma200": 39.81,
+      "high52": 57.54,
+      "low52": 26.95,
+      "pct_off_high": -18.8,
+      "pct_above_low": 73.3,
+      "rs_nh": false,
+      "vcp": {
+        "score": 8,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-05",
+            "lo_date": "2026-12-03",
+            "high": 55.53,
+            "low": 43.06,
+            "depth_pct": 22.5,
+            "vol_ratio": 0.99
+          }
+        ],
+        "pivot": 55.53,
+        "stop": 43.06,
+        "final_depth_pct": 22.5,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 20
+      }
+    },
+    {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "rs_rank": 71,
@@ -18986,6 +19022,58 @@
         "vol_declining": false,
         "dryup": true,
         "base_days": 37
+      }
+    },
+    {
+      "ticker": "SKYH",
+      "name": "Sky Harbour Group Corporation Class A Common Stock",
+      "rs_rank": 71,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 11.31,
+      "ma50": 10.09,
+      "ma150": 10.02,
+      "ma200": 9.96,
+      "high52": 11.7,
+      "low52": 8.28,
+      "pct_off_high": -3.3,
+      "pct_above_low": 36.5,
+      "rs_nh": true,
+      "vcp": {
+        "score": 44,
+        "count": 2,
+        "contractions": [
+          {
+            "hi_date": "2026-09-03",
+            "lo_date": "2026-10-21",
+            "high": 10.6,
+            "low": 8.98,
+            "depth_pct": 15.3,
+            "vol_ratio": 0.94
+          },
+          {
+            "hi_date": "2026-11-16",
+            "lo_date": "2026-11-25",
+            "high": 11.48,
+            "low": 10.23,
+            "depth_pct": 10.9,
+            "vol_ratio": 1.32
+          }
+        ],
+        "pivot": 11.48,
+        "stop": 10.23,
+        "final_depth_pct": 10.9,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 64
       }
     },
     {
