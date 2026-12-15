@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T11:49:46.837563",
-  "data_date": "2026-12-11",
+  "generated_at": "2026-12-15T16:03:26.242025",
+  "data_date": "2026-12-14",
   "freshness": {
-    "expected_date": "2026-12-11",
+    "expected_date": "2026-12-14",
     "fresh_ratio": 1.0,
     "retries": 0,
     "stale": false
@@ -10,9 +10,141 @@
   "market": "kr",
   "universe": "한국 전 종목 (KOSPI·KOSDAQ, 1,000원+, 유동성 필터)",
   "universe_size": 2572,
-  "analyzed": 1319,
-  "passed": 29,
+  "analyzed": 1326,
+  "passed": 35,
   "results": [
+    {
+      "ticker": "042510.KQ",
+      "name": "라온시큐어",
+      "rs_rank": 99,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 28650.0,
+      "ma50": 17739.4,
+      "ma150": 11976.27,
+      "ma200": 11511.6,
+      "high52": 29800.0,
+      "low52": 6320.0,
+      "pct_off_high": -3.9,
+      "pct_above_low": 353.3,
+      "rs_nh": true,
+      "vcp": {
+        "score": 28,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-16",
+            "lo_date": "2026-11-25",
+            "high": 16650.0,
+            "low": 12250.0,
+            "depth_pct": 26.4,
+            "vol_ratio": 0.51
+          }
+        ],
+        "pivot": 16650.0,
+        "stop": 12250.0,
+        "final_depth_pct": 26.4,
+        "vol_declining": false,
+        "dryup": true,
+        "base_days": 21
+      }
+    },
+    {
+      "ticker": "051630.KS",
+      "name": "진양화학",
+      "rs_rank": 99,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 6630.0,
+      "ma50": 3637.72,
+      "ma150": 2252.84,
+      "ma200": 2251.45,
+      "high52": 6810.0,
+      "low52": 880.0,
+      "pct_off_high": -2.6,
+      "pct_above_low": 653.4,
+      "rs_nh": true,
+      "vcp": {
+        "score": 28,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-18",
+            "lo_date": "2026-11-24",
+            "high": 5850.0,
+            "low": 4205.0,
+            "depth_pct": 28.1,
+            "vol_ratio": 0.72
+          }
+        ],
+        "pivot": 5850.0,
+        "stop": 4205.0,
+        "final_depth_pct": 28.1,
+        "vol_declining": false,
+        "dryup": true,
+        "base_days": 19
+      }
+    },
+    {
+      "ticker": "150900.KQ",
+      "name": "파수AI",
+      "rs_rank": 99,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 12580.0,
+      "ma50": 5946.5,
+      "ma150": 4475.3,
+      "ma200": 4370.7,
+      "high52": 12800.0,
+      "low52": 2725.0,
+      "pct_off_high": -1.7,
+      "pct_above_low": 361.7,
+      "rs_nh": true,
+      "vcp": {
+        "score": 28,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-03",
+            "lo_date": "2026-11-06",
+            "high": 5770.0,
+            "low": 4015.0,
+            "depth_pct": 30.4,
+            "vol_ratio": 5.75
+          }
+        ],
+        "pivot": 5770.0,
+        "stop": 4015.0,
+        "final_depth_pct": 30.4,
+        "vol_declining": false,
+        "dryup": true,
+        "base_days": 30
+      }
+    },
     {
       "ticker": "356680.KQ",
       "name": "엑스게이트",
@@ -27,14 +159,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 28900.0,
-      "ma50": 17341.8,
-      "ma150": 15695.27,
-      "ma200": 14030.7,
+      "price": 31600.0,
+      "ma50": 17610.8,
+      "ma150": 15782.8,
+      "ma200": 14150.95,
       "high52": 35550.0,
       "low52": 6100.0,
-      "pct_off_high": -18.7,
-      "pct_above_low": 373.8,
+      "pct_off_high": -11.1,
+      "pct_above_low": 418.0,
       "rs_nh": false,
       "vcp": {
         "score": 8,
@@ -54,7 +186,7 @@
         "final_depth_pct": 22.1,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 5
+        "base_days": 6
       }
     },
     {
@@ -71,14 +203,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 215000.0,
-      "ma50": 120066.0,
-      "ma150": 79191.33,
-      "ma200": 75096.0,
-      "high52": 228500.0,
+      "price": 266500.0,
+      "ma50": 123840.0,
+      "ma150": 80546.0,
+      "ma200": 76103.0,
+      "high52": 279000.0,
       "low52": 50800.0,
-      "pct_off_high": -5.9,
-      "pct_above_low": 323.2,
+      "pct_off_high": -4.5,
+      "pct_above_low": 424.6,
       "rs_nh": true,
       "vcp": {
         "score": 0,
@@ -106,14 +238,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 68100.0,
-      "ma50": 33702.4,
-      "ma150": 21039.67,
-      "ma200": 19417.2,
-      "high52": 76600.0,
+      "price": 74200.0,
+      "ma50": 34797.0,
+      "ma150": 21428.53,
+      "ma200": 19700.28,
+      "high52": 77700.0,
       "low52": 11000.0,
-      "pct_off_high": -11.1,
-      "pct_above_low": 519.1,
+      "pct_off_high": -4.5,
+      "pct_above_low": 574.5,
       "rs_nh": true,
       "vcp": {
         "score": 0,
@@ -125,94 +257,6 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 0
-      }
-    },
-    {
-      "ticker": "042510.KQ",
-      "name": "라온시큐어",
-      "rs_rank": 98,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 24500.0,
-      "ma50": 17386.2,
-      "ma150": 11875.73,
-      "ma200": 11415.95,
-      "high52": 27100.0,
-      "low52": 6320.0,
-      "pct_off_high": -9.6,
-      "pct_above_low": 287.7,
-      "rs_nh": true,
-      "vcp": {
-        "score": 28,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-16",
-            "lo_date": "2026-11-25",
-            "high": 16650.0,
-            "low": 12250.0,
-            "depth_pct": 26.4,
-            "vol_ratio": 0.51
-          }
-        ],
-        "pivot": 16650.0,
-        "stop": 12250.0,
-        "final_depth_pct": 26.4,
-        "vol_declining": false,
-        "dryup": true,
-        "base_days": 20
-      }
-    },
-    {
-      "ticker": "052460.KQ",
-      "name": "아이크래프트",
-      "rs_rank": 98,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 8250.0,
-      "ma50": 6498.8,
-      "ma150": 5055.07,
-      "ma200": 4687.32,
-      "high52": 8610.0,
-      "low52": 2250.0,
-      "pct_off_high": -4.2,
-      "pct_above_low": 266.7,
-      "rs_nh": true,
-      "vcp": {
-        "score": 28,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-10-28",
-            "lo_date": "2026-11-12",
-            "high": 7290.0,
-            "low": 5050.0,
-            "depth_pct": 30.7,
-            "vol_ratio": 0.9
-          }
-        ],
-        "pivot": 7290.0,
-        "stop": 5050.0,
-        "final_depth_pct": 30.7,
-        "vol_declining": false,
-        "dryup": true,
-        "base_days": 33
       }
     },
     {
@@ -229,14 +273,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 30550.0,
-      "ma50": 26797.0,
-      "ma150": 22911.2,
-      "ma200": 21921.55,
+      "price": 30150.0,
+      "ma50": 26959.0,
+      "ma150": 22926.87,
+      "ma200": 22017.45,
       "high52": 38250.0,
       "low52": 6660.0,
-      "pct_off_high": -20.1,
-      "pct_above_low": 358.7,
+      "pct_off_high": -21.2,
+      "pct_above_low": 352.7,
       "rs_nh": false,
       "vcp": {
         "score": 24,
@@ -264,12 +308,12 @@
         "final_depth_pct": 26.8,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 33
+        "base_days": 34
       }
     },
     {
-      "ticker": "150900.KQ",
-      "name": "파수AI",
+      "ticker": "052460.KQ",
+      "name": "아이크래프트",
       "rs_rank": 98,
       "checks": {
         "price_above_150_200": true,
@@ -281,34 +325,78 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 9940.0,
-      "ma50": 5772.9,
-      "ma150": 4429.97,
-      "ma200": 4327.62,
-      "high52": 11300.0,
-      "low52": 2725.0,
-      "pct_off_high": -12.0,
-      "pct_above_low": 264.8,
-      "rs_nh": false,
+      "price": 8810.0,
+      "ma50": 6549.6,
+      "ma150": 5087.13,
+      "ma200": 4713.73,
+      "high52": 8900.0,
+      "low52": 2250.0,
+      "pct_off_high": -1.0,
+      "pct_above_low": 291.6,
+      "rs_nh": true,
       "vcp": {
         "score": 13,
         "count": 1,
         "contractions": [
           {
-            "hi_date": "2026-11-03",
-            "lo_date": "2026-11-06",
-            "high": 5770.0,
-            "low": 4015.0,
-            "depth_pct": 30.4,
-            "vol_ratio": 5.75
+            "hi_date": "2026-10-28",
+            "lo_date": "2026-11-12",
+            "high": 7290.0,
+            "low": 5050.0,
+            "depth_pct": 30.7,
+            "vol_ratio": 0.9
           }
         ],
-        "pivot": 5770.0,
-        "stop": 4015.0,
-        "final_depth_pct": 30.4,
+        "pivot": 7290.0,
+        "stop": 5050.0,
+        "final_depth_pct": 30.7,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 29
+        "base_days": 34
+      }
+    },
+    {
+      "ticker": "092870.KQ",
+      "name": "엑시콘",
+      "rs_rank": 98,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 56400.0,
+      "ma50": 54784.0,
+      "ma150": 35166.0,
+      "ma200": 34035.48,
+      "high52": 74700.0,
+      "low52": 10110.0,
+      "pct_off_high": -24.5,
+      "pct_above_low": 457.9,
+      "rs_nh": false,
+      "vcp": {
+        "score": 8,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-12-04",
+            "lo_date": "2026-12-11",
+            "high": 74700.0,
+            "low": 49200.0,
+            "depth_pct": 34.1,
+            "vol_ratio": 1.2
+          }
+        ],
+        "pivot": 74700.0,
+        "stop": 49200.0,
+        "final_depth_pct": 34.1,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 7
       }
     },
     {
@@ -325,17 +413,17 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 16540.0,
-      "ma50": 14398.6,
-      "ma150": 10491.4,
-      "ma200": 9776.5,
+      "price": 16940.0,
+      "ma50": 14503.8,
+      "ma150": 10555.2,
+      "ma200": 9826.05,
       "high52": 18620.0,
       "low52": 6270.0,
-      "pct_off_high": -11.2,
-      "pct_above_low": 163.8,
+      "pct_off_high": -9.0,
+      "pct_above_low": 170.2,
       "rs_nh": true,
       "vcp": {
-        "score": 23,
+        "score": 16,
         "count": 1,
         "contractions": [
           {
@@ -351,8 +439,8 @@
         "stop": 15600.0,
         "final_depth_pct": 16.2,
         "vol_declining": false,
-        "dryup": true,
-        "base_days": 7
+        "dryup": false,
+        "base_days": 8
       }
     },
     {
@@ -369,14 +457,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 7120.0,
-      "ma50": 5127.9,
-      "ma150": 4496.83,
-      "ma200": 4090.22,
+      "price": 7110.0,
+      "ma50": 5172.8,
+      "ma150": 4517.37,
+      "ma200": 4112.68,
       "high52": 8220.0,
       "low52": 2030.0,
-      "pct_off_high": -13.4,
-      "pct_above_low": 250.7,
+      "pct_off_high": -13.5,
+      "pct_above_low": 250.2,
       "rs_nh": true,
       "vcp": {
         "score": 13,
@@ -396,7 +484,51 @@
         "final_depth_pct": 21.7,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 28
+        "base_days": 29
+      }
+    },
+    {
+      "ticker": "010280.KQ",
+      "name": "아이티센엔텍",
+      "rs_rank": 97,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 10000.0,
+      "ma50": 5925.4,
+      "ma150": 5613.67,
+      "ma200": 5598.38,
+      "high52": 11640.0,
+      "low52": 4050.0,
+      "pct_off_high": -14.1,
+      "pct_above_low": 146.9,
+      "rs_nh": true,
+      "vcp": {
+        "score": 8,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-12-10",
+            "lo_date": "2026-12-10",
+            "high": 11640.0,
+            "low": 8660.0,
+            "depth_pct": 25.6,
+            "vol_ratio": 17.97
+          }
+        ],
+        "pivot": 11640.0,
+        "stop": 8660.0,
+        "final_depth_pct": 25.6,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 3
       }
     },
     {
@@ -413,14 +545,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 11310.0,
-      "ma50": 10806.8,
-      "ma150": 8196.93,
-      "ma200": 7755.55,
+      "price": 11820.0,
+      "ma50": 10829.2,
+      "ma150": 8220.07,
+      "ma200": 7780.5,
       "high52": 14250.0,
       "low52": 4075.0,
-      "pct_off_high": -20.6,
-      "pct_above_low": 177.5,
+      "pct_off_high": -17.1,
+      "pct_above_low": 190.1,
       "rs_nh": false,
       "vcp": {
         "score": 31,
@@ -440,7 +572,7 @@
         "final_depth_pct": 18.9,
         "vol_declining": false,
         "dryup": true,
-        "base_days": 6
+        "base_days": 7
       }
     },
     {
@@ -457,15 +589,15 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 339500.0,
-      "ma50": 289010.0,
-      "ma150": 235782.67,
-      "ma200": 224704.67,
-      "high52": 348000.0,
+      "price": 349000.0,
+      "ma50": 290410.0,
+      "ma150": 236716.0,
+      "ma200": 225491.35,
+      "high52": 358500.0,
       "low52": 141000.0,
-      "pct_off_high": -2.4,
-      "pct_above_low": 140.8,
-      "rs_nh": false,
+      "pct_off_high": -2.6,
+      "pct_above_low": 147.5,
+      "rs_nh": true,
       "vcp": {
         "score": 29,
         "count": 2,
@@ -492,138 +624,7 @@
         "final_depth_pct": 20.4,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 47
-      }
-    },
-    {
-      "ticker": "010280.KQ",
-      "name": "아이티센엔텍",
-      "rs_rank": 96,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 9730.0,
-      "ma50": 5841.4,
-      "ma150": 5586.67,
-      "ma200": 5575.3,
-      "high52": 11640.0,
-      "low52": 4050.0,
-      "pct_off_high": -16.4,
-      "pct_above_low": 140.2,
-      "rs_nh": true,
-      "vcp": {
-        "score": 8,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-12-10",
-            "lo_date": "2026-12-10",
-            "high": 11640.0,
-            "low": 8660.0,
-            "depth_pct": 25.6,
-            "vol_ratio": 17.97
-          }
-        ],
-        "pivot": 11640.0,
-        "stop": 8660.0,
-        "final_depth_pct": 25.6,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 2
-      }
-    },
-    {
-      "ticker": "043590.KQ",
-      "name": "웰킵스하이텍",
-      "rs_rank": 96,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 2280.0,
-      "ma50": 1744.1,
-      "ma150": 1428.51,
-      "ma200": 1407.59,
-      "high52": 2754.0,
-      "low52": 750.0,
-      "pct_off_high": -17.2,
-      "pct_above_low": 204.0,
-      "rs_nh": false,
-      "vcp": {
-        "score": 0,
-        "count": 0,
-        "contractions": [],
-        "pivot": null,
-        "stop": null,
-        "final_depth_pct": null,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 0
-      }
-    },
-    {
-      "ticker": "089860.KS",
-      "name": "롯데렌탈",
-      "rs_rank": 95,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 58200.0,
-      "ma50": 54917.0,
-      "ma150": 43786.67,
-      "ma200": 40791.69,
-      "high52": 59100.0,
-      "low52": 26650.0,
-      "pct_off_high": -1.5,
-      "pct_above_low": 118.4,
-      "rs_nh": false,
-      "vcp": {
-        "score": 41,
-        "count": 2,
-        "contractions": [
-          {
-            "hi_date": "2026-09-01",
-            "lo_date": "2026-09-16",
-            "high": 53100.0,
-            "low": 47250.0,
-            "depth_pct": 11.0,
-            "vol_ratio": 0.89
-          },
-          {
-            "hi_date": "2026-10-01",
-            "lo_date": "2026-10-15",
-            "high": 52100.0,
-            "low": 48150.0,
-            "depth_pct": 7.6,
-            "vol_ratio": 0.94
-          }
-        ],
-        "pivot": 52100.0,
-        "stop": 48150.0,
-        "final_depth_pct": 7.6,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 70
+        "base_days": 48
       }
     },
     {
@@ -640,14 +641,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 78700.0,
-      "ma50": 72000.0,
-      "ma150": 54678.0,
-      "ma200": 52625.75,
+      "price": 76700.0,
+      "ma50": 72274.0,
+      "ma150": 54914.33,
+      "ma200": 52724.25,
       "high52": 84400.0,
       "low52": 31400.0,
-      "pct_off_high": -6.8,
-      "pct_above_low": 150.6,
+      "pct_off_high": -9.1,
+      "pct_above_low": 144.3,
       "rs_nh": false,
       "vcp": {
         "score": 36,
@@ -667,7 +668,7 @@
         "final_depth_pct": 13.4,
         "vol_declining": false,
         "dryup": true,
-        "base_days": 9
+        "base_days": 10
       }
     },
     {
@@ -684,14 +685,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 65000.0,
-      "ma50": 58628.0,
-      "ma150": 51761.0,
-      "ma200": 49109.5,
+      "price": 64800.0,
+      "ma50": 58977.0,
+      "ma150": 51839.67,
+      "ma200": 49255.5,
       "high52": 70300.0,
       "low52": 23150.0,
-      "pct_off_high": -7.5,
-      "pct_above_low": 180.8,
+      "pct_off_high": -7.8,
+      "pct_above_low": 179.9,
       "rs_nh": false,
       "vcp": {
         "score": 31,
@@ -711,7 +712,7 @@
         "final_depth_pct": 24.6,
         "vol_declining": false,
         "dryup": true,
-        "base_days": 19
+        "base_days": 20
       }
     },
     {
@@ -728,14 +729,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 53800.0,
-      "ma50": 43167.0,
-      "ma150": 37201.0,
-      "ma200": 36249.71,
+      "price": 57000.0,
+      "ma50": 43407.0,
+      "ma150": 37315.67,
+      "ma200": 36376.32,
       "high52": 58000.0,
       "low52": 23388.82,
-      "pct_off_high": -7.2,
-      "pct_above_low": 130.0,
+      "pct_off_high": -1.7,
+      "pct_above_low": 143.7,
       "rs_nh": true,
       "vcp": {
         "score": 29,
@@ -763,7 +764,42 @@
         "final_depth_pct": 21.2,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 47
+        "base_days": 48
+      }
+    },
+    {
+      "ticker": "043590.KQ",
+      "name": "웰킵스하이텍",
+      "rs_rank": 95,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 2170.0,
+      "ma50": 1754.12,
+      "ma150": 1432.38,
+      "ma200": 1410.74,
+      "high52": 2754.0,
+      "low52": 750.0,
+      "pct_off_high": -21.2,
+      "pct_above_low": 189.3,
+      "rs_nh": false,
+      "vcp": {
+        "score": 0,
+        "count": 0,
+        "contractions": [],
+        "pivot": null,
+        "stop": null,
+        "final_depth_pct": null,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 0
       }
     },
     {
@@ -780,17 +816,17 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 136300.0,
-      "ma50": 123986.0,
-      "ma150": 116016.67,
-      "ma200": 106340.71,
+      "price": 140300.0,
+      "ma50": 123862.0,
+      "ma150": 116372.67,
+      "ma200": 106684.14,
       "high52": 165900.0,
       "low52": 59942.23,
-      "pct_off_high": -17.8,
-      "pct_above_low": 127.4,
+      "pct_off_high": -15.4,
+      "pct_above_low": 134.1,
       "rs_nh": true,
       "vcp": {
-        "score": 49,
+        "score": 56,
         "count": 3,
         "contractions": [
           {
@@ -823,13 +859,13 @@
         "final_depth_pct": 13.1,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 47
+        "base_days": 48
       }
     },
     {
-      "ticker": "008930.KS",
-      "name": "한미사이언스",
-      "rs_rank": 92,
+      "ticker": "089860.KS",
+      "name": "롯데렌탈",
+      "rs_rank": 94,
       "checks": {
         "price_above_150_200": true,
         "ma150_above_ma200": true,
@@ -840,15 +876,111 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 57000.0,
-      "ma50": 51613.0,
-      "ma150": 42903.67,
-      "ma200": 41908.3,
+      "price": 58200.0,
+      "ma50": 55061.0,
+      "ma150": 43961.67,
+      "ma200": 40921.12,
+      "high52": 59100.0,
+      "low52": 26650.0,
+      "pct_off_high": -1.5,
+      "pct_above_low": 118.4,
+      "rs_nh": false,
+      "vcp": {
+        "score": 41,
+        "count": 2,
+        "contractions": [
+          {
+            "hi_date": "2026-09-01",
+            "lo_date": "2026-09-16",
+            "high": 53100.0,
+            "low": 47250.0,
+            "depth_pct": 11.0,
+            "vol_ratio": 0.89
+          },
+          {
+            "hi_date": "2026-10-01",
+            "lo_date": "2026-10-15",
+            "high": 52100.0,
+            "low": 48150.0,
+            "depth_pct": 7.6,
+            "vol_ratio": 0.94
+          }
+        ],
+        "pivot": 52100.0,
+        "stop": 48150.0,
+        "final_depth_pct": 7.6,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 71
+      }
+    },
+    {
+      "ticker": "236200.KQ",
+      "name": "슈프리마",
+      "rs_rank": 94,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 69100.0,
+      "ma50": 55475.0,
+      "ma150": 51328.84,
+      "ma200": 50735.34,
+      "high52": 70500.0,
+      "low52": 33827.85,
+      "pct_off_high": -2.0,
+      "pct_above_low": 104.3,
+      "rs_nh": true,
+      "vcp": {
+        "score": 18,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-12-07",
+            "lo_date": "2026-12-08",
+            "high": 66700.0,
+            "low": 59500.0,
+            "depth_pct": 10.8,
+            "vol_ratio": 4.41
+          }
+        ],
+        "pivot": 66700.0,
+        "stop": 59500.0,
+        "final_depth_pct": 10.8,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 6
+      }
+    },
+    {
+      "ticker": "008930.KS",
+      "name": "한미사이언스",
+      "rs_rank": 91,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 57500.0,
+      "ma50": 51709.0,
+      "ma150": 43042.0,
+      "ma200": 41984.72,
       "high52": 63800.0,
       "low52": 25600.0,
-      "pct_off_high": -10.7,
-      "pct_above_low": 122.7,
-      "rs_nh": true,
+      "pct_off_high": -9.9,
+      "pct_above_low": 124.6,
+      "rs_nh": false,
       "vcp": {
         "score": 16,
         "count": 1,
@@ -867,12 +999,12 @@
         "final_depth_pct": 19.4,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 8
+        "base_days": 9
       }
     },
     {
-      "ticker": "000400.KS",
-      "name": "롯데손해보험",
+      "ticker": "241710.KQ",
+      "name": "코스메카코리아",
       "rs_rank": 91,
       "checks": {
         "price_above_150_200": true,
@@ -884,14 +1016,154 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 2645.0,
-      "ma50": 2489.4,
-      "ma150": 2197.29,
-      "ma200": 2185.96,
+      "price": 118400.0,
+      "ma50": 107938.0,
+      "ma150": 100005.33,
+      "ma200": 94851.0,
+      "high52": 155500.0,
+      "low52": 62900.0,
+      "pct_off_high": -23.9,
+      "pct_above_low": 88.2,
+      "rs_nh": false,
+      "vcp": {
+        "score": 8,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-26",
+            "lo_date": "2026-12-09",
+            "high": 135500.0,
+            "low": 110100.0,
+            "depth_pct": 18.7,
+            "vol_ratio": 0.96
+          }
+        ],
+        "pivot": 135500.0,
+        "stop": 110100.0,
+        "final_depth_pct": 18.7,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 13
+      }
+    },
+    {
+      "ticker": "036800.KQ",
+      "name": "나이스정보통신",
+      "rs_rank": 90,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 7940.0,
+      "ma50": 7664.0,
+      "ma150": 6741.67,
+      "ma200": 6359.29,
+      "high52": 8750.0,
+      "low52": 4309.98,
+      "pct_off_high": -9.3,
+      "pct_above_low": 84.2,
+      "rs_nh": true,
+      "vcp": {
+        "score": 44,
+        "count": 2,
+        "contractions": [
+          {
+            "hi_date": "2026-10-02",
+            "lo_date": "2026-11-02",
+            "high": 8750.0,
+            "low": 6910.0,
+            "depth_pct": 21.0,
+            "vol_ratio": 0.73
+          },
+          {
+            "hi_date": "2026-11-16",
+            "lo_date": "2026-11-23",
+            "high": 8200.0,
+            "low": 7050.0,
+            "depth_pct": 14.0,
+            "vol_ratio": 0.75
+          }
+        ],
+        "pivot": 8200.0,
+        "stop": 7050.0,
+        "final_depth_pct": 14.0,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 50
+      }
+    },
+    {
+      "ticker": "068930.KQ",
+      "name": "디지털대성",
+      "rs_rank": 90,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 10740.0,
+      "ma50": 9709.4,
+      "ma150": 8593.13,
+      "ma200": 8506.2,
+      "high52": 11020.0,
+      "low52": 6810.0,
+      "pct_off_high": -2.5,
+      "pct_above_low": 57.7,
+      "rs_nh": true,
+      "vcp": {
+        "score": 35,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-30",
+            "lo_date": "2026-12-02",
+            "high": 10980.0,
+            "low": 10000.0,
+            "depth_pct": 8.9,
+            "vol_ratio": 1.38
+          }
+        ],
+        "pivot": 10980.0,
+        "stop": 10000.0,
+        "final_depth_pct": 8.9,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 11
+      }
+    },
+    {
+      "ticker": "000400.KS",
+      "name": "롯데손해보험",
+      "rs_rank": 89,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 2650.0,
+      "ma50": 2500.0,
+      "ma150": 2200.49,
+      "ma200": 2186.59,
       "high52": 3280.0,
       "low52": 1576.0,
-      "pct_off_high": -19.4,
-      "pct_above_low": 67.8,
+      "pct_off_high": -19.2,
+      "pct_above_low": 68.1,
       "rs_nh": true,
       "vcp": {
         "score": 66,
@@ -919,100 +1191,12 @@
         "final_depth_pct": 8.7,
         "vol_declining": true,
         "dryup": true,
-        "base_days": 43
+        "base_days": 44
       }
     },
     {
-      "ticker": "241710.KQ",
-      "name": "코스메카코리아",
-      "rs_rank": 91,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 116800.0,
-      "ma50": 107878.0,
-      "ma150": 99728.67,
-      "ma200": 94766.0,
-      "high52": 155500.0,
-      "low52": 62900.0,
-      "pct_off_high": -24.9,
-      "pct_above_low": 85.7,
-      "rs_nh": false,
-      "vcp": {
-        "score": 8,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-26",
-            "lo_date": "2026-12-09",
-            "high": 135500.0,
-            "low": 110100.0,
-            "depth_pct": 18.7,
-            "vol_ratio": 0.96
-          }
-        ],
-        "pivot": 135500.0,
-        "stop": 110100.0,
-        "final_depth_pct": 18.7,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 12
-      }
-    },
-    {
-      "ticker": "068930.KQ",
-      "name": "디지털대성",
-      "rs_rank": 90,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 10560.0,
-      "ma50": 9682.2,
-      "ma150": 8575.93,
-      "ma200": 8492.72,
-      "high52": 11020.0,
-      "low52": 6810.0,
-      "pct_off_high": -4.2,
-      "pct_above_low": 55.1,
-      "rs_nh": true,
-      "vcp": {
-        "score": 35,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-30",
-            "lo_date": "2026-12-02",
-            "high": 10980.0,
-            "low": 10000.0,
-            "depth_pct": 8.9,
-            "vol_ratio": 1.38
-          }
-        ],
-        "pivot": 10980.0,
-        "stop": 10000.0,
-        "final_depth_pct": 8.9,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 10
-      }
-    },
-    {
-      "ticker": "204620.KQ",
-      "name": "글로벌텍스프리",
+      "ticker": "003490.KS",
+      "name": "대한항공",
       "rs_rank": 89,
       "checks": {
         "price_above_150_200": true,
@@ -1024,34 +1208,122 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 6500.0,
-      "ma50": 5858.0,
-      "ma150": 5382.9,
-      "ma200": 5268.02,
-      "high52": 7040.0,
-      "low52": 3955.0,
-      "pct_off_high": -7.7,
-      "pct_above_low": 64.3,
-      "rs_nh": false,
+      "price": 32900.0,
+      "ma50": 29882.0,
+      "ma150": 28181.0,
+      "ma200": 27254.66,
+      "high52": 33900.0,
+      "low52": 20959.68,
+      "pct_off_high": -2.9,
+      "pct_above_low": 57.0,
+      "rs_nh": true,
       "vcp": {
         "score": 28,
         "count": 1,
         "contractions": [
           {
-            "hi_date": "2026-11-05",
-            "lo_date": "2026-11-18",
-            "high": 5980.0,
-            "low": 4810.0,
-            "depth_pct": 19.6,
-            "vol_ratio": 0.98
+            "hi_date": "2026-11-19",
+            "lo_date": "2026-11-26",
+            "high": 32950.0,
+            "low": 29100.0,
+            "depth_pct": 11.7,
+            "vol_ratio": 0.85
           }
         ],
-        "pivot": 5980.0,
-        "stop": 4810.0,
-        "final_depth_pct": 19.6,
+        "pivot": 32950.0,
+        "stop": 29100.0,
+        "final_depth_pct": 11.7,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 18
+      }
+    },
+    {
+      "ticker": "003350.KS",
+      "name": "한국화장품제조",
+      "rs_rank": 89,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 13950.0,
+      "ma50": 13691.2,
+      "ma150": 11367.73,
+      "ma200": 10912.8,
+      "high52": 17910.0,
+      "low52": 6750.0,
+      "pct_off_high": -22.1,
+      "pct_above_low": 106.7,
+      "rs_nh": false,
+      "vcp": {
+        "score": 23,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-12-02",
+            "lo_date": "2026-12-08",
+            "high": 15690.0,
+            "low": 13000.0,
+            "depth_pct": 17.1,
+            "vol_ratio": 1.23
+          }
+        ],
+        "pivot": 15690.0,
+        "stop": 13000.0,
+        "final_depth_pct": 17.1,
         "vol_declining": false,
         "dryup": true,
-        "base_days": 27
+        "base_days": 9
+      }
+    },
+    {
+      "ticker": "192440.KQ",
+      "name": "슈피겐코리아",
+      "rs_rank": 89,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 11730.0,
+      "ma50": 9918.6,
+      "ma150": 9884.09,
+      "ma200": 9533.65,
+      "high52": 12966.67,
+      "low52": 7050.0,
+      "pct_off_high": -9.5,
+      "pct_above_low": 66.4,
+      "rs_nh": true,
+      "vcp": {
+        "score": 16,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-11-30",
+            "lo_date": "2026-11-30",
+            "high": 12966.67,
+            "low": 10416.67,
+            "depth_pct": 19.7,
+            "vol_ratio": 25.94
+          }
+        ],
+        "pivot": 12966.67,
+        "stop": 10416.67,
+        "final_depth_pct": 19.7,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 11
       }
     },
     {
@@ -1068,14 +1340,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 106800.0,
-      "ma50": 102441.46,
-      "ma150": 96040.22,
-      "ma200": 90868.9,
+      "price": 108000.0,
+      "ma50": 102629.4,
+      "ma150": 96217.55,
+      "ma200": 90993.42,
       "high52": 111015.04,
-      "low52": 65487.03,
-      "pct_off_high": -3.8,
-      "pct_above_low": 63.1,
+      "low52": 65487.04,
+      "pct_off_high": -2.7,
+      "pct_above_low": 64.9,
       "rs_nh": true,
       "vcp": {
         "score": 28,
@@ -1095,12 +1367,12 @@
         "final_depth_pct": 13.8,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 16
+        "base_days": 17
       }
     },
     {
-      "ticker": "003490.KS",
-      "name": "대한항공",
+      "ticker": "204620.KQ",
+      "name": "글로벌텍스프리",
       "rs_rank": 88,
       "checks": {
         "price_above_150_200": true,
@@ -1112,34 +1384,34 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 31300.0,
-      "ma50": 29848.0,
-      "ma150": 28125.33,
-      "ma200": 27212.19,
-      "high52": 32950.0,
-      "low52": 20959.68,
-      "pct_off_high": -5.0,
-      "pct_above_low": 49.3,
+      "price": 6440.0,
+      "ma50": 5870.2,
+      "ma150": 5388.17,
+      "ma200": 5273.82,
+      "high52": 7040.0,
+      "low52": 3955.0,
+      "pct_off_high": -8.5,
+      "pct_above_low": 62.8,
       "rs_nh": false,
       "vcp": {
-        "score": 21,
+        "score": 28,
         "count": 1,
         "contractions": [
           {
-            "hi_date": "2026-11-19",
-            "lo_date": "2026-11-26",
-            "high": 32950.0,
-            "low": 29100.0,
-            "depth_pct": 11.7,
-            "vol_ratio": 0.85
+            "hi_date": "2026-11-05",
+            "lo_date": "2026-11-18",
+            "high": 5980.0,
+            "low": 4810.0,
+            "depth_pct": 19.6,
+            "vol_ratio": 0.98
           }
         ],
-        "pivot": 32950.0,
-        "stop": 29100.0,
-        "final_depth_pct": 11.7,
+        "pivot": 5980.0,
+        "stop": 4810.0,
+        "final_depth_pct": 19.6,
         "vol_declining": false,
-        "dryup": false,
-        "base_days": 17
+        "dryup": true,
+        "base_days": 28
       }
     },
     {
@@ -1156,14 +1428,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 11500.0,
-      "ma50": 11121.2,
-      "ma150": 9940.87,
-      "ma200": 9882.35,
+      "price": 11330.0,
+      "ma50": 11158.8,
+      "ma150": 9948.0,
+      "ma200": 9891.75,
       "high52": 12960.0,
       "low52": 7610.0,
-      "pct_off_high": -11.3,
-      "pct_above_low": 51.1,
+      "pct_off_high": -12.6,
+      "pct_above_low": 48.9,
       "rs_nh": false,
       "vcp": {
         "score": 23,
@@ -1183,7 +1455,51 @@
         "final_depth_pct": 18.8,
         "vol_declining": false,
         "dryup": true,
-        "base_days": 27
+        "base_days": 28
+      }
+    },
+    {
+      "ticker": "017890.KQ",
+      "name": "한국알콜",
+      "rs_rank": 87,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 15300.0,
+      "ma50": 14951.4,
+      "ma150": 13797.13,
+      "ma200": 13342.7,
+      "high52": 16960.0,
+      "low52": 9980.0,
+      "pct_off_high": -9.8,
+      "pct_above_low": 53.3,
+      "rs_nh": true,
+      "vcp": {
+        "score": 16,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-10-29",
+            "lo_date": "2026-11-25",
+            "high": 16960.0,
+            "low": 13040.0,
+            "depth_pct": 23.1,
+            "vol_ratio": 0.92
+          }
+        ],
+        "pivot": 16960.0,
+        "stop": 13040.0,
+        "final_depth_pct": 23.1,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 33
       }
     },
     {
@@ -1200,14 +1516,14 @@
         "within_25pct_52w_high": true,
         "rs_rank_70plus": true
       },
-      "price": 17070.0,
-      "ma50": 16529.6,
-      "ma150": 16208.93,
-      "ma200": 15835.85,
+      "price": 17450.0,
+      "ma50": 16497.6,
+      "ma150": 16207.93,
+      "ma200": 15854.9,
       "high52": 22200.0,
       "low52": 11200.0,
-      "pct_off_high": -23.1,
-      "pct_above_low": 52.4,
+      "pct_off_high": -21.4,
+      "pct_above_low": 55.8,
       "rs_nh": true,
       "vcp": {
         "score": 64,
@@ -1243,57 +1559,13 @@
         "final_depth_pct": 13.1,
         "vol_declining": false,
         "dryup": true,
-        "base_days": 37
-      }
-    },
-    {
-      "ticker": "011200.KS",
-      "name": "HMM",
-      "rs_rank": 85,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 23800.0,
-      "ma50": 22526.0,
-      "ma150": 21134.67,
-      "ma200": 21089.49,
-      "high52": 25100.0,
-      "low52": 17910.0,
-      "pct_off_high": -5.2,
-      "pct_above_low": 32.9,
-      "rs_nh": false,
-      "vcp": {
-        "score": 23,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-11-03",
-            "lo_date": "2026-11-11",
-            "high": 23800.0,
-            "low": 19840.0,
-            "depth_pct": 16.6,
-            "vol_ratio": 1.03
-          }
-        ],
-        "pivot": 23800.0,
-        "stop": 19840.0,
-        "final_depth_pct": 16.6,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 29
+        "base_days": 38
       }
     },
     {
       "ticker": "020560.KS",
       "name": "아시아나항공",
-      "rs_rank": 84,
+      "rs_rank": 83,
       "checks": {
         "price_above_150_200": true,
         "ma150_above_ma200": true,
@@ -1305,9 +1577,9 @@
         "rs_rank_70plus": true
       },
       "price": 8550.0,
-      "ma50": 8014.2,
-      "ma150": 7570.67,
-      "ma200": 7463.4,
+      "ma50": 8016.6,
+      "ma150": 7581.07,
+      "ma200": 7467.45,
       "high52": 8990.0,
       "low52": 6500.0,
       "pct_off_high": -4.9,
@@ -1331,7 +1603,7 @@
         "final_depth_pct": 14.5,
         "vol_declining": false,
         "dryup": false,
-        "base_days": 23
+        "base_days": 24
       }
     }
   ]
