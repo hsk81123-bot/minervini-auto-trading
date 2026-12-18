@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T02:31:18.016342",
+  "generated_at": "2026-12-18T01:46:55.991347",
   "data_date": "2026-12-16",
   "freshness": {
-    "expected_date": "2026-12-16",
-    "fresh_ratio": 0.9983,
+    "expected_date": "2026-12-17",
+    "fresh_ratio": 0.0171,
     "retries": 2,
-    "stale": false
+    "stale": true
   },
   "market": "us",
   "universe": "US 전 종목 ($10+, 유동성 필터)",
@@ -9928,7 +9928,7 @@
             "high": 191.56,
             "low": 177.97,
             "depth_pct": 7.1,
-            "vol_ratio": 1.11
+            "vol_ratio": 1.12
           }
         ],
         "pivot": 191.56,
@@ -12313,7 +12313,7 @@
       "ma150": 100.93,
       "ma200": 99.37,
       "high52": 115.5,
-      "low52": 80.58,
+      "low52": 80.59,
       "pct_off_high": -4.8,
       "pct_above_low": 36.5,
       "rs_nh": true,
@@ -13213,50 +13213,6 @@
       }
     },
     {
-      "ticker": "ZBH",
-      "name": "Zimmer Biomet Holdings, Inc. Common Stock",
-      "rs_rank": 75,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 104.15,
-      "ma50": 101.5,
-      "ma150": 94.92,
-      "ma200": 93.47,
-      "high52": 112.55,
-      "low52": 78.7,
-      "pct_off_high": -7.5,
-      "pct_above_low": 32.3,
-      "rs_nh": true,
-      "vcp": {
-        "score": 28,
-        "count": 1,
-        "contractions": [
-          {
-            "hi_date": "2026-12-07",
-            "lo_date": "2026-12-16",
-            "high": 110.99,
-            "low": 102.77,
-            "depth_pct": 7.4,
-            "vol_ratio": 0.89
-          }
-        ],
-        "pivot": 110.99,
-        "stop": 102.77,
-        "final_depth_pct": 7.4,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 8
-      }
-    },
-    {
       "ticker": "NPK",
       "name": "National Presto Industries, Inc. Common Stock",
       "rs_rank": 75,
@@ -13438,6 +13394,50 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 30
+      }
+    },
+    {
+      "ticker": "ZBH",
+      "name": "Zimmer Biomet Holdings, Inc. Common Stock",
+      "rs_rank": 74,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 104.15,
+      "ma50": 101.5,
+      "ma150": 94.92,
+      "ma200": 93.47,
+      "high52": 112.55,
+      "low52": 78.7,
+      "pct_off_high": -7.5,
+      "pct_above_low": 32.3,
+      "rs_nh": true,
+      "vcp": {
+        "score": 28,
+        "count": 1,
+        "contractions": [
+          {
+            "hi_date": "2026-12-07",
+            "lo_date": "2026-12-16",
+            "high": 110.99,
+            "low": 102.77,
+            "depth_pct": 7.4,
+            "vol_ratio": 0.89
+          }
+        ],
+        "pivot": 110.99,
+        "stop": 102.77,
+        "final_depth_pct": 7.4,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 8
       }
     },
     {
