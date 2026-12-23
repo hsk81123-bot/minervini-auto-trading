@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T03:09:01.313240",
+  "generated_at": "2026-12-23T02:25:25.099818",
   "data_date": "2026-12-21",
   "freshness": {
-    "expected_date": "2026-12-21",
-    "fresh_ratio": 0.9998,
-    "retries": 0,
-    "stale": false
+    "expected_date": "2026-12-22",
+    "fresh_ratio": 0.015,
+    "retries": 2,
+    "stale": true
   },
   "market": "us",
   "universe": "US 전 종목 ($10+, 유동성 필터)",
