@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T02:44:06.119055",
+  "generated_at": "2026-12-26T02:07:48.280675",
   "data_date": "2026-12-24",
   "freshness": {
     "expected_date": "2026-12-24",
-    "fresh_ratio": 0.9998,
-    "retries": 2,
+    "fresh_ratio": 1.0,
+    "retries": 0,
     "stale": false
   },
   "market": "us",
   "universe": "US 전 종목 ($10+, 유동성 필터)",
   "universe_size": 5112,
-  "analyzed": 2326,
+  "analyzed": 2325,
   "passed": 390,
   "results": [
     {
@@ -6054,66 +6054,6 @@
       }
     },
     {
-      "ticker": "FTRE",
-      "name": "Fortrea Holdings Inc.",
-      "rs_rank": 92,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 23.0,
-      "ma50": 21.48,
-      "ma150": 19.22,
-      "ma200": 17.18,
-      "high52": 26.16,
-      "low52": 8.55,
-      "pct_off_high": -12.1,
-      "pct_above_low": 169.0,
-      "rs_nh": false,
-      "vcp": {
-        "score": 51,
-        "count": 3,
-        "contractions": [
-          {
-            "hi_date": "2026-10-28",
-            "lo_date": "2026-11-03",
-            "high": 26.16,
-            "low": 19.66,
-            "depth_pct": 24.8,
-            "vol_ratio": 1.72
-          },
-          {
-            "hi_date": "2026-11-09",
-            "lo_date": "2026-11-20",
-            "high": 23.04,
-            "low": 18.3,
-            "depth_pct": 20.6,
-            "vol_ratio": 0.84
-          },
-          {
-            "hi_date": "2026-12-03",
-            "lo_date": "2026-12-14",
-            "high": 22.5,
-            "low": 19.0,
-            "depth_pct": 15.6,
-            "vol_ratio": 0.74
-          }
-        ],
-        "pivot": 22.5,
-        "stop": 19.0,
-        "final_depth_pct": 15.6,
-        "vol_declining": true,
-        "dryup": false,
-        "base_days": 41
-      }
-    },
-    {
       "ticker": "CHYM",
       "name": "Chime Financial, Inc.",
       "rs_rank": 92,
@@ -6723,6 +6663,66 @@
         "vol_declining": true,
         "dryup": false,
         "base_days": 49
+      }
+    },
+    {
+      "ticker": "FTRE",
+      "name": "Fortrea Holdings Inc.",
+      "rs_rank": 91,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 23.0,
+      "ma50": 21.48,
+      "ma150": 19.22,
+      "ma200": 17.18,
+      "high52": 26.16,
+      "low52": 8.55,
+      "pct_off_high": -12.1,
+      "pct_above_low": 169.0,
+      "rs_nh": false,
+      "vcp": {
+        "score": 51,
+        "count": 3,
+        "contractions": [
+          {
+            "hi_date": "2026-10-28",
+            "lo_date": "2026-11-03",
+            "high": 26.16,
+            "low": 19.66,
+            "depth_pct": 24.8,
+            "vol_ratio": 1.72
+          },
+          {
+            "hi_date": "2026-11-09",
+            "lo_date": "2026-11-20",
+            "high": 23.04,
+            "low": 18.3,
+            "depth_pct": 20.6,
+            "vol_ratio": 0.84
+          },
+          {
+            "hi_date": "2026-12-03",
+            "lo_date": "2026-12-14",
+            "high": 22.5,
+            "low": 19.0,
+            "depth_pct": 15.6,
+            "vol_ratio": 0.74
+          }
+        ],
+        "pivot": 22.5,
+        "stop": 19.0,
+        "final_depth_pct": 15.6,
+        "vol_declining": true,
+        "dryup": false,
+        "base_days": 41
       }
     },
     {
@@ -15901,58 +15901,6 @@
       }
     },
     {
-      "ticker": "SBRA",
-      "name": "Sabra Health Care REIT, Inc.",
-      "rs_rank": 77,
-      "checks": {
-        "price_above_150_200": true,
-        "ma150_above_ma200": true,
-        "ma200_rising_1m": true,
-        "ma50_above_150_200": true,
-        "price_above_ma50": true,
-        "above_52w_low_30pct": true,
-        "within_25pct_52w_high": true,
-        "rs_rank_70plus": true
-      },
-      "price": 22.65,
-      "ma50": 20.72,
-      "ma150": 19.92,
-      "ma200": 19.81,
-      "high52": 22.68,
-      "low52": 16.79,
-      "pct_off_high": -0.1,
-      "pct_above_low": 34.9,
-      "rs_nh": true,
-      "vcp": {
-        "score": 49,
-        "count": 2,
-        "contractions": [
-          {
-            "hi_date": "2026-11-09",
-            "lo_date": "2026-11-18",
-            "high": 21.25,
-            "low": 20.0,
-            "depth_pct": 5.9,
-            "vol_ratio": 0.89
-          },
-          {
-            "hi_date": "2026-12-15",
-            "lo_date": "2026-12-16",
-            "high": 22.44,
-            "low": 21.32,
-            "depth_pct": 5.0,
-            "vol_ratio": 1.11
-          }
-        ],
-        "pivot": 22.44,
-        "stop": 21.32,
-        "final_depth_pct": 5.0,
-        "vol_declining": false,
-        "dryup": false,
-        "base_days": 33
-      }
-    },
-    {
       "ticker": "GSAT",
       "name": "Globalstar, Inc.",
       "rs_rank": 77,
@@ -16290,6 +16238,58 @@
         "vol_declining": false,
         "dryup": false,
         "base_days": 36
+      }
+    },
+    {
+      "ticker": "SBRA",
+      "name": "Sabra Health Care REIT, Inc.",
+      "rs_rank": 76,
+      "checks": {
+        "price_above_150_200": true,
+        "ma150_above_ma200": true,
+        "ma200_rising_1m": true,
+        "ma50_above_150_200": true,
+        "price_above_ma50": true,
+        "above_52w_low_30pct": true,
+        "within_25pct_52w_high": true,
+        "rs_rank_70plus": true
+      },
+      "price": 22.65,
+      "ma50": 20.72,
+      "ma150": 19.92,
+      "ma200": 19.81,
+      "high52": 22.68,
+      "low52": 16.79,
+      "pct_off_high": -0.1,
+      "pct_above_low": 34.9,
+      "rs_nh": true,
+      "vcp": {
+        "score": 49,
+        "count": 2,
+        "contractions": [
+          {
+            "hi_date": "2026-11-09",
+            "lo_date": "2026-11-18",
+            "high": 21.25,
+            "low": 20.0,
+            "depth_pct": 5.9,
+            "vol_ratio": 0.89
+          },
+          {
+            "hi_date": "2026-12-15",
+            "lo_date": "2026-12-16",
+            "high": 22.44,
+            "low": 21.32,
+            "depth_pct": 5.0,
+            "vol_ratio": 1.11
+          }
+        ],
+        "pivot": 22.44,
+        "stop": 21.32,
+        "final_depth_pct": 5.0,
+        "vol_declining": false,
+        "dryup": false,
+        "base_days": 33
       }
     },
     {
