@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T02:47:36.665633",
+  "generated_at": "2027-01-02T02:31:01.748988",
   "data_date": "2026-12-31",
   "freshness": {
     "expected_date": "2026-12-31",
-    "fresh_ratio": 0.9996,
-    "retries": 1,
+    "fresh_ratio": 1.0,
+    "retries": 0,
     "stale": false
   },
   "market": "us",
